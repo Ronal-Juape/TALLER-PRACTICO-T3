@@ -1,0 +1,8 @@
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\bin\Debug\Taller-PracticoT3.exe.config
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\bin\Debug\Taller-PracticoT3.exe
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\bin\Debug\Taller-PracticoT3.pdb
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\obj\Debug\Taller-PracticoT3.csproj.AssemblyReference.cache
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\obj\Debug\Taller-PracticoT3.csproj.CoreCompileInputs.cache
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\obj\Debug\Taller-PracticoT3.exe
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\obj\Debug\Taller-PracticoT3.pdb
+C:\Users\Juape\source\repos\Taller-PracticoT3\Taller-PracticoT3\obj\Debug\Taller-PracticoT3.exe.config
